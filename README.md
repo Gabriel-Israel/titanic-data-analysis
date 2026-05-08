@@ -11,9 +11,9 @@ about passenger survival.
 - Numpy
 
 ## Task performed
-    Data Exploration
-    Data Cleaning
-    Data insight Extraction
+- Data Exploration
+- Data Cleaning
+- Data insight Extraction
 
 ## Key Functions
 - Data exploration function
